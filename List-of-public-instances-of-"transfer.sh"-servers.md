@@ -7,4 +7,4 @@ You can find here below some found public instances with their maximum file size
 And more there...: 
 * https://www.shodan.io/search?query=Transfer.sh+HTTP+Server
 * https://platform.censys.io/search?q=web.endpoints.http.body%3A+%22transfer.sh%22
-
+* https://nafanz.github.io/ (cf. https://github.com/maaaaz/trnsfr/issues/1) 
